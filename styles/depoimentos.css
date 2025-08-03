@@ -1,0 +1,62 @@
+@charset "UTF-8";
+
+.depoimentos {
+    max-width: 1216px;
+    margin: auto;
+    background-color: var(--fundo-terciario);
+    border-radius: 16px;
+    padding: 64px;
+    text-align: center;
+    margin: 0 16px 96px 16px;
+}
+
+.depoimentos h2 {
+    font-size: .875em;
+    font-weight: 600;
+    color: var(--texto-secundario);
+}
+
+.depoimentos h3 {
+    max-width: 1088px;
+    margin: 16px auto;
+    font-size: 2em;
+    font-weight: 500;
+    color: var(--texto-primario);
+}
+
+.container-avatar {
+    border-radius: 200px;
+    width: 56px;
+    height: 56px;
+    margin: 16px auto;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-avatar img {
+    height: 100%;
+}
+
+.depoimentos h4 {
+    font-weight: 500;
+    color: var(--texto-primario);
+    margin-bottom: 8px;
+}
+
+.depoimentos p {
+    font-size: .875em;
+    color: var(--texto-terciario);
+}
+
+@media screen and (max-width: 1024px) {
+    .depoimentos {
+        padding: 16px;
+        margin-bottom: 32px;
+    }
+
+    .depoimentos h3 {
+        font-size: 1.5em;
+    }
+}

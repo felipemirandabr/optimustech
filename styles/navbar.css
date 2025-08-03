@@ -1,0 +1,129 @@
+@charset "UTF-8";
+
+.navbar {
+    max-width: 1280px;
+    height: 80px;
+    padding: 0 32px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+
+input[type="checkbox"] {
+    display: none;
+}
+
+input[type="checkbox"]:checked ~ .menu-hamburguer {
+    display: block;
+}
+
+span.material-symbols-outlined {
+    display: none;
+    color: #8E2424;
+    padding: 0 4px;
+}
+
+.menu-hamburguer {
+    position: absolute;
+    top: 64px;
+    left: 16px;
+    display: none;
+}
+
+.menu-hamburguer li {
+    padding: 5px 20px;
+    margin: 5px 0;
+    border-left: 2px solid var(--borda-secundaria);
+}
+
+.menu-hamburguer li:hover {
+    border-left: 2px solid var(--texto-secundario);
+}
+
+.menu-hamburguer a {
+    text-decoration: none;
+    color: var(--texto-terciario);
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.menu-hamburguer li:hover a {
+    color: var(--texto-secundario);
+}
+
+.navbar>div,
+.navbar>nav.menu-horizontal {
+    display: flex;
+    align-items: center;
+}
+
+.navbar>div.logomarca>h1 {
+    font-size: 1.125em;
+    font-weight: 500;
+    color: var(--texto-quartenario);
+    margin-left: .5em;
+}
+
+.navbar>nav {
+    margin-left: 7.5em;
+}
+
+.navbar>nav>li {
+    list-style-type: none;
+    margin-left: 2em;
+}
+
+.navbar>nav>li>a:hover {
+    color: var(--texto-secundario);
+}
+
+.navbar>nav>li>a {
+    text-decoration: none;
+    color: var(--texto-terciario);
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.navbar>div.botoes {
+    margin-left: auto;
+}
+
+.navbar>div.botoes>div.botao {
+    margin: .75em;
+    padding: 10px 18px;
+    border-radius: .5em;
+}
+
+.navbar>div.botoes>div.destaque {
+    background-color: var(--texto-secundario);
+}
+
+.navbar>div.botoes>div.botao>a {
+    text-decoration: none;
+    color: var(--texto-terciario);
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.navbar>div.botoes>div.destaque>a {
+    color: var(--fundo-primario);
+}
+
+@media screen and (max-width: 1024px) {
+    .navbar {
+        padding: 0 2px;
+    }
+
+    span.material-symbols-outlined {
+        display: block;
+    }
+
+    .navbar>nav.menu-horizontal {
+        display: none;
+    }
+
+    .navbar>div.botoes>div.botao {
+    margin: 2px;
+    padding: 10px 10px;
+    }
+}

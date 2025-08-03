@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+.metricas {
+    max-width: 1280px;
+    height: 288px;
+    padding: 0 32px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    box-sizing: border-box;
+}
+
+.metricas h2 {
+    font-size: 3.75em;
+    font-weight: 600;
+    color: var(--texto-secundario);
+    margin-bottom: 12px;
+}
+
+.metricas h3 {
+    font-size: 1.125em;
+    font-weight: 500;
+    color: var(--texto-primario);
+    margin-bottom: 8px;
+}
+
+.metricas p {
+    color: var(--texto-terciario);
+}
+
+.container-metrica {
+    width: 280px;
+}
+
+@media screen and (max-width: 1024px) {
+    .metricas {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 78px;
+        padding: 0 8px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .metricas {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 16px;
+        padding: 0 8px;
+    }
+}
